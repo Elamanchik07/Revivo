@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "REVIVO",
+    "slug": "revivo-marketplace",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.revivo.marketplace",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Allow REVIVO to access your camera to take photos of items you want to sell.",
+        "NSPhotoLibraryUsageDescription": "Allow REVIVO to access your photos so you can upload images of items you want to sell.",
+        "NSLocationWhenInUseUsageDescription": "Allow REVIVO to access your location to show items near you."
+      }
+    },
+    "android": {
+      "package": "com.revivo.marketplace",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ]
+    },
+    "web": {
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "The app accesses your photos to let you share them with your friends."
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow REVIVO to use your location."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
